@@ -48,8 +48,7 @@ it sends nothing elsewhere and stores nothing. What the assistant reads through 
 (your account status, the session's participants, chat, live transcript,
 contacts and the list of windows you could share) goes to the assistant as
 part of your conversation, under your OpenAI account's terms. Participants
-decide in their own Drovio app whether AI apps may read their captions and see
-their screen.
+decide in their own Drovio app whether AI apps may read their captions.
 
 - Drovio's privacy policy: https://www.drovio.com/privacy-policy/
 - Questions about your data: privacy@drovio.com
