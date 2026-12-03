@@ -36,6 +36,12 @@ In Claude Code:
 Claude asks you before anything that calls someone, lets someone in, shares
 your screen or ends something in your name.
 
+Examples:
+
+- "Start a Drovio meeting and give me its link"
+- "Call my contact Alex on Drovio"
+- "Sum up what was decided in my Drovio session"
+
 ## Data and privacy
 
 The plugin runs `drovio mcp` on your computer, which communicates only with
