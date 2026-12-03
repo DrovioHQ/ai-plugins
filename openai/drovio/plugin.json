@@ -19,8 +19,14 @@
         "shortDescription": "Run your Drovio sessions",
         "longDescription": "Drovio is screen sharing for people and AI agents. This plugin lets ChatGPT and Codex drive the Drovio desktop app on your computer through its command-line tool: start a meeting and give you its link, call your contacts, let guests in, share a screen or a window, and sum up what was said from the live transcript and the chat.\n\nIt needs the Drovio desktop app, version 3.7.2 or later, running and signed in, with its drovio command on your PATH. It runs only on your computer, in local threads. The assistant asks you before anything that calls someone, lets someone in, shares your screen or ends something in your name. Participants decide in their own Drovio app whether AI apps may read their captions.",
         "developerName": "Drovio SAS",
-        "category": "Productivity",
-        "capabilities": ["Read", "Write"],
+        "category": "Communication",
+        "capabilities": [
+          "Start Drovio meetings",
+          "Call contacts",
+          "Admit guests",
+          "Share a screen or window",
+          "Recap sessions"
+        ],
         "websiteURL": "https://www.drovio.com",
         "supportURL": "https://help.drovio.com/",
         "privacyPolicyURL": "https://www.drovio.com/privacy-policy/",
