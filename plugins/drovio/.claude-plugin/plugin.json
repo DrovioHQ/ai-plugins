@@ -10,5 +10,10 @@
   "homepage": "https://www.drovio.com",
   "repository": "https://github.com/DrovioHQ/ai-plugins",
   "license": "Apache-2.0",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.drovio.com/latest/",
+  "supportUrl": "https://help.drovio.com/",
+  "privacyPolicyUrl": "https://www.drovio.com/privacy-policy/",
+  "termsOfServiceUrl": "https://www.drovio.com/terms-of-service/",
   "keywords": ["screen sharing", "meetings", "remote collaboration", "transcript"]
 }
