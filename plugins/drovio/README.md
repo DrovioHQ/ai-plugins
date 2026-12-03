@@ -46,11 +46,11 @@ could share) goes to Claude as part of your conversation, under your Claude
 account's terms. Participants decide in their own Drovio app whether AI apps
 may read their captions and see their screen.
 
-Drovio's privacy policy: https://www.drovio.com/privacy-policy/
-Questions about your data: privacy@drovio.com
+- Drovio's privacy policy: https://www.drovio.com/privacy-policy/
+- Questions about your data: privacy@drovio.com
 
 ## Support
 
-Help center, for using Drovio: https://help.drovio.com/
-Technical documentation: https://docs.drovio.com/latest/
-Support: support@drovio.com
+- Help center, for using Drovio: https://help.drovio.com/
+- Technical documentation: https://docs.drovio.com/latest/
+- Support: support@drovio.com
