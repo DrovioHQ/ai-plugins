@@ -1,0 +1,15 @@
+{
+  "name": "drovio",
+  "description": "Drovio's plugins for Claude: run Drovio sessions and recap them from Claude Code and Cowork.",
+  "owner": {
+    "name": "Drovio",
+    "url": "https://www.drovio.com"
+  },
+  "plugins": [
+    {
+      "name": "drovio",
+      "source": "./plugins/drovio",
+      "description": "Run Drovio sessions and recap them from Claude: start a meeting, call contacts, let guests in, share a screen, and sum up what was said, through the Drovio app on your computer."
+    }
+  ]
+}
