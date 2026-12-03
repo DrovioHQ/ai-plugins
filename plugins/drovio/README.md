@@ -22,7 +22,7 @@ The first time Claude calls a Drovio tool, the app asks you to allow it.
 In Claude Code:
 
 ```
-/plugin install drovio --marketplace DrovioHQ/claude-plugins
+/plugin install drovio --marketplace DrovioHQ/ai-plugins
 ```
 
 ## Use it
@@ -38,9 +38,9 @@ your screen or ends something in your name.
 
 ## Data and privacy
 
-The plugin runs `drovio mcp` on your computer, which talks only to the Drovio
-app through a local connection. It sends nothing elsewhere and stores
-nothing. What Claude reads through it (your account status, the session's
+The plugin runs `drovio mcp` on your computer, which communicates only with
+the Drovio app through a local connection. It sends nothing elsewhere and
+stores nothing. What Claude reads through it (your account status, the session's
 participants, chat, live transcript, contacts and the list of windows you
 could share) goes to Claude as part of your conversation, under your Claude
 account's terms. Participants decide in their own Drovio app whether AI apps

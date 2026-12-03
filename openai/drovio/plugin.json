@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "drovio",
+  "version": "1.0.0",
+  "description": "Run Drovio sessions and recap them from ChatGPT and Codex: start a meeting, call contacts, let guests in, share a screen, and sum up what was said, through the Drovio app on your computer.",
+  "author": {
+    "name": "Drovio",
+    "url": "https://www.drovio.com"
+  },
+  "homepage": "https://www.drovio.com",
+  "repository": "https://github.com/DrovioHQ/ai-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["screen sharing", "meetings", "remote collaboration", "transcript"],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Drovio",
+        "shortDescription": "Run your Drovio sessions",
+        "longDescription": "Drovio is screen sharing for people and AI agents. This plugin lets ChatGPT and Codex drive the Drovio desktop app on your computer through its command-line tool: start a meeting and give you its link, call your contacts, let guests in, share a screen or a window, and sum up what was said from the live transcript and the chat.\n\nIt needs the Drovio desktop app, version 3.7.2 or later, running and signed in, with its drovio command on your PATH. It runs only on your computer, in local threads. The assistant asks you before anything that calls someone, lets someone in, shares your screen or ends something in your name. Participants decide in their own Drovio app whether AI apps may read their captions and see their screen.",
+        "developerName": "Drovio SAS",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://www.drovio.com",
+        "supportURL": "https://help.drovio.com/",
+        "privacyPolicyURL": "https://www.drovio.com/privacy-policy/",
+        "termsOfServiceURL": "https://www.drovio.com/terms-of-service/",
+        "defaultPrompt": [
+          "Start a Drovio meeting and give me its link",
+          "Call my contact Alex on Drovio",
+          "Sum up what was decided in my Drovio session"
+        ],
+        "brandColor": "#7848df",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

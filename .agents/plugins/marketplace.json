@@ -1,0 +1,20 @@
+{
+  "name": "drovio",
+  "interface": {
+    "displayName": "Drovio"
+  },
+  "plugins": [
+    {
+      "name": "drovio",
+      "source": {
+        "source": "local",
+        "path": "./openai/drovio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
